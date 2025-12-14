@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gideon Kipngeno - IT Graduate & Networking Specialist Portfolio. Showcasing skills in web development, networking, and system support.">
+    <meta name="keywords" content="IT Graduate, Web Developer, Networking Specialist, System Support, Portfolio">
+    <meta property="og:title" content="Gideon Kipngeno | IT Professional Portfolio">
+    <meta property="og:description" content="Recent IT graduate specializing in networking, system support, and web development.">
+    <meta property="og:image" content="assets/preview-image.jpg">
+    <title>Gideon Kipngeno | IT & Networking Specialist</title>
+    <link rel="stylesheet" href="css/master.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar" aria-label="Main Navigation">
+            <div class="container">
+                <a href="#home" class="logo">GK</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-toggle" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Gideon Kipngeno</h1>
+                <h2 class="hero-subtitle">IT Graduate & Networking Specialist</h2>
+                <p class="hero-description">Passionate about creating innovative solutions with modern web technologies and providing reliable networking & system support. Seeking opportunities to grow and contribute to impactful IT projects.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Contact Me</a>
+                    <a href="assets/resume.pdf" download class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>IT graduate with a Bachelor's degree in Information Technology and 2 years of practical experience through internships and freelance projects. Passionate about web development, cloud technologies, and creating user-centric digital solutions.</p>
+                    <p>Currently expanding my knowledge in JavaScript frameworks and cloud architecture while seeking a full-time position in a dynamic tech company.</p>
+                    
+                    <!-- Collapsible Education Section -->
+                    <div class="education collapsible-section">
+                        <div class="collapsible-header">
+                            <h3>Education & Certifications</h3>
+                            <span class="collapse-icon">
+                                <i class="fas fa-chevron-down"></i>
+                            </span>
+                        </div>
+                        <div class="collapsible-content">
+                            <div class="education-item">
+                                <h4>Bachelor of Science in Information Technology</h4>
+                                <p class="institution">Zetech University, 2016-2020</p>
+                                <p>GPA: 3.8/4.0 | Dean's List (2019, 2020)</p>
+                            </div>
+                            <div class="education-item">
+                                <h4>Full Stack Web Development Bootcamp</h4>
+                                <p class="institution">Moringa School, 2021</p>
+                                <p>Completed intensive 6-month program focusing on modern web technologies</p>
+                            </div>
+                            <div class="education-item">
+                                <h4>AWS Cloud Practitioner Certification</h4>
+                                <p class="institution">Amazon Web Services, 2022</p>
+                                <p>Certified in cloud fundamentals and AWS services</p>
+                            </div>
+                            <div class="education-item">
+                                <h4>CCNA Routing & Switching</h4>
+                                <p class="institution">Cisco, 2021</p>
+                                <p>Network fundamentals and infrastructure services</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" id="project-count">0</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="experience-years">0</div>
+                        <div class="stat-label">Years of Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="certificate-count">0</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="client-count">0</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend Development</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend Development</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Node.js</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Python</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">MySQL</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-network-wired"></i> Networking & Support</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Network Configuration</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">System Administration</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Technical Support</span>
+                        <div class="skill-bar">
+                            <div class="skill-level" data-level="90"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title">Services Offered</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Networking & System Support</h3>
+                    <p>Network setup, configuration, troubleshooting, and maintenance for businesses and organizations.</p>
+                    <ul>
+                        <li>LAN/WAN Configuration</li>
+                        <li>Network Security</li>
+                        <li>System Maintenance</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Technical Support</h3>
+                    <p>Comprehensive IT support including hardware/software troubleshooting and user training.</p>
+                    <ul>
+                        <li>Hardware Troubleshooting</li>
+                        <li>Software Installation</li>
+                        <li>User Training & Support</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Custom website development from simple landing pages to complex web applications.</p>
+                    <ul>
+                        <li>Responsive Web Design</li>
+                        <li>Frontend Development</li>
+                        <li>Backend Integration</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>System Administration</h3>
+                    <p>Server management, cloud services setup, and system optimization for efficiency.</p>
+                    <ul>
+                        <li>Server Management</li>
+                        <li>Cloud Services (AWS)</li>
+                        <li>System Optimization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Jun 2023 - Dec 2023</div>
+                    <div class="timeline-content">
+                        <h3>IT Support & Web Development Intern</h3>
+                        <h4>Tech Solutions Inc.</h4>
+                        <ul>
+                            <li>Developed responsive web components using HTML, CSS, and JavaScript</li>
+                            <li>Assisted in building a customer portal with React and Node.js</li>
+                            <li>Provided technical support to 50+ employees</li>
+                            <li>Participated in agile development cycles and code reviews</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Jan 2023 - May 2023</div>
+                    <div class="timeline-content">
+                        <h3>IT Support Specialist (Part-time)</h3>
+                        <h4>University IT Department</h4>
+                        <ul>
+                            <li>Provided technical support to 200+ students and faculty</li>
+                            <li>Maintained computer labs and resolved hardware/software issues</li>
+                            <li>Assisted in network troubleshooting and system updates</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Sep 2022 - Dec 2022</div>
+                    <div class="timeline-content">
+                        <h3>Freelance Web Developer & IT Consultant</h3>
+                        <h4>Self-Employed</h4>
+                        <ul>
+                            <li>Created websites for 5+ small local businesses</li>
+                            <li>Implemented SEO best practices to improve client visibility</li>
+                            <li>Provided IT consulting and support services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <h2 class="section-title">Project Portfolio</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Dev</button>
+                <button class="filter-btn" data-filter="network">Networking</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-Commerce Website</h3>
+                        <p>Responsive online store with shopping cart and checkout functionality.</p>
+                        <div class="portfolio-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="portfolio-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="fullstack">
+                    <div class="portfolio-img">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Task Management App</h3>
+                        <p>Full-stack application with user authentication and real-time updates.</p>
+                        <div class="portfolio-tags">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="portfolio-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="network">
+                    <div class="portfolio-img">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Network Monitoring Dashboard</h3>
+                        <p>Real-time network monitoring system with alert functionality.</p>
+                        <div class="portfolio-tags">
+                            <span>Python</span>
+                            <span>SNMP</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="portfolio-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-img">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Data Visualization Dashboard</h3>
+                        <p>Interactive dashboard for displaying and analyzing business metrics.</p>
+                        <div class="portfolio-tags">
+                            <span>D3.js</span>
+                            <span>JavaScript</span>
+                            <span>Chart.js</span>
+                        </div>
+                        <div class="portfolio-links">
+                            <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                            <a href="#" class="portfolio-link"><i class="fab fa-github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog">
+        <div class="container">
+            <h2 class="section-title">Latest Articles</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Networking</span>
+                        <h3>Essential Network Security Practices for Small Businesses</h3>
+                        <p>Learn the fundamental security measures every small business should implement to protect their network infrastructure.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Jan 15, 2024</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Web Development</span>
+                        <h3>Building Responsive Websites with Modern CSS</h3>
+                        <p>A comprehensive guide to creating responsive layouts using CSS Grid, Flexbox, and media queries.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Dec 20, 2023</span>
+                            <span><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Security</span>
+                        <h3>Best Practices for System Hardening</h3>
+                        <p>Step-by-step guide to securing your systems against common threats and vulnerabilities.</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Nov 10, 2023</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Testimonials</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <p>"Gideon provided excellent technical support for our office network. His quick response time and professional approach solved our connectivity issues efficiently."</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Johnson</h4>
+                            <p>Office Manager, TechCorp Ltd.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"The website Gideon built for our business exceeded our expectations. It's responsive, fast, and has significantly improved our online presence."</p>
+                        <div class="testimonial-author">
+                            <h4>Michael Chen</h4>
+                            <p>Business Owner, Creative Solutions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"Professional, knowledgeable, and reliable. Gideon's system administration skills helped optimize our server performance by 40%."</p>
+                        <div class="testimonial-author">
+                            <h4>David Kimani</h4>
+                            <p>CTO, Startup Innovations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-prev" aria-label="Previous testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="testimonial-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="testimonial-next" aria-label="Next testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>kipngenio@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+254 726 550 759</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Nairobi, Kenya</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/yourusername" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://twitter.com/yourusername" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="mailto:kipngenio@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                    <div class="references">
+                        <h4>References Available Upon Request</h4>
+                        <p>Professional references from previous internships and academic mentors.</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" id="name" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" id="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" id="subject" required>
+                            <span class="error-message" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" id="message" rows="5" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <div class="spinner hidden"></div>
+                        </button>
+                        <div class="form-success hidden" id="form-success">
+                            <i class="fas fa-check-circle"></i> Message sent successfully!
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gideon Kipngeno</h3>
+                    <p>IT Graduate & Networking Specialist passionate about creating innovative solutions and providing reliable technical support.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Networking Support</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">System Administration</a></li>
+                        <li><a href="#services">Technical Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gideon Kipngeno. All rights reserved.</p>
+                <p>This portfolio website was built with HTML, CSS, and JavaScript.</p>
+                <button id="back-to-top" aria-label="Back to top">
+                    <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
